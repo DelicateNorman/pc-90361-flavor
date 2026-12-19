@@ -1,0 +1,26 @@
+$ python3 -I -B submission/algebra.py
+complex polar coefficient identity: ok
+derivative numerator -5*(t + 1)*(t**2 + t*(-3 + 6*sqrt(3)/5) + 1)/8
+derivative numerator -(t - 1)*(t**2 + t*(3*sqrt(3)/4 + 3) + 1)/2
+squared optimum 3/16 + 3*sqrt(3)/16
+dispersion (4*om**2 - 13)*(4*om**2 + 3)/((2*om - 3)*(2*om - 1)*(2*om + 1)*(2*om + 3))
+root derivative -4*sqrt(3)*I/3
+growth loss from the response matrix sqrt(3)*Hn2/64 + sqrt(3)*Hs2/192 + sqrt(3)*Tm2/192 + sqrt(3)*Tn2/192 + 3*sqrt(3)*Tp2/64 + 3*sqrt(3)*Ts2/64 + W*(-sqrt(3)*Z/3 + 5*sqrt(3)/12)
+matches for arbitrary squared widths, cap mass and cap latitude
+streaming-axis substitution changes cost as expected
+
+$ python3 -I -B submission/spatial.py
+258 growing beam modes; maximum error 8.566480858007708e-13 omitting wedge term 0.11575927200208591
+
+$ python3 -I -B submission/direct.py
+sharp 0.7157230794232952 R 2.420001334824222
+insufficient density margin rejected
+0.7 14 loss 0.8053228641654809 0.8053228641675519 predicted 0.8037644980228027
+0.7 17 loss 0.8039587268086731 0.8039587266471213 predicted 0.8037644980228027
+0.7 20 loss 0.8037887678091735 0.8037887677785768 predicted 0.8037644980228027
+0.25 14 loss 0.7915648690361888 0.7915648690508345 predicted 0.7269528522038446
+0.25 17 loss 0.7348750195927984 0.734875019533447 predicted 0.7269528522038446
+0.25 20 loss 0.7279407679823343 0.7279407681388838 predicted 0.7269528522038446
+0.1 20 loss 0.7542091497563631 0.7542091504730911 predicted 0.7175198430681831
+0.1 23 loss 0.7220977004819016 0.7220977066048134 predicted 0.7175198430681831
+0.1 26 loss 0.7180919528078079 0.7180919331246374 predicted 0.7175198430681831
